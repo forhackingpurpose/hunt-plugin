@@ -1,0 +1,13 @@
+{
+  "name": "hunt-marketplace",
+  "owner": {
+    "name": "HUNT maintainers"
+  },
+  "plugins": [
+    {
+      "name": "hunt",
+      "source": "./",
+      "description": "Authorized security assessment evidence review and reporting skills"
+    }
+  ]
+}
